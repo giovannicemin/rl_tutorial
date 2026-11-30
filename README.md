@@ -29,6 +29,9 @@ one, hints you can expand, and optional ⭐ exercises for those who finish early
 
 ## Setup
 
+You can work **on your own computer** (recommended: faster, and your work is saved locally) or on
+**Google Colab** (see [below](#running-on-google-colab-no-installation)).
+
 ### 1. Get the code
 ```bash
 git clone https://github.com/giovannicemin/rl_tutorial.git
@@ -108,6 +111,21 @@ Then open the notebooks in the `notebooks/` folder.
   the Command Prompt with `.venv\Scripts\activate.bat`.
 - Still stuck? Send the full output of `python check_setup.py` to Giovanni Cemin
   before the tutorial.
+
+---
+
+## Running on Google Colab
+You need a Google account. Click on a badge to open the notebook in Colab:
+
+| notebook | |
+|---|---|
+| 1. The environment | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/1_environment.ipynb) |
+| 2. REINFORCE | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/2_reinforce.ipynb) |
+| 3. PPO | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/3_ppo.ipynb) |
+| 4. Qubit control | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/4_qubit_control.ipynb) |
+| 5. Continuous actions and two qubits | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/5_continuous_two_qubits.ipynb) |
+
+- **Save your own copy:** *File → Save a copy in Drive*. Otherwise your work is lost when you close the tab.
 
 ---
 
