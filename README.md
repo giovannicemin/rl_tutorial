@@ -16,6 +16,8 @@ Master students at the Max Planck Institute for the Science of Light, Erlangen
   - `4_qubit_control`: prepare a qubit state with full and partial observations, delayed, sparse and
     measurement-based rewards, and noise with active feedback.
   - `5_continuous_two_qubits`: continuous control angles with a Gaussian policy, and a Bell state on two qubits.
+  - `6_ground_state_circuits` (bonus, proof of concept): prepare the ground state of the Heisenberg chain with a
+    quantum circuit built gate by gate by the agent, with the energy as the reward, with and without noise.
 
 Each notebook is self-guided: a short recap of the theory, exercises marked 📝 with a check cell after each
 one, hints you can expand, and optional ⭐ exercises for those who finish early.
@@ -30,7 +32,7 @@ one, hints you can expand, and optional ⭐ exercises for those who finish early
 ## Setup
 
 You can work **on your own computer** (recommended: faster, and your work is saved locally) or on
-**Google Colab** (see [below](#running-on-google-colab-no-installation)).
+**Google Colab** (see [below](#running-on-google-colab)).
 
 ### 1. Get the code
 ```bash
@@ -124,8 +126,9 @@ You need a Google account. Click on a badge to open the notebook in Colab:
 | 3. PPO | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/3_ppo.ipynb) |
 | 4. Qubit control | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/4_qubit_control.ipynb) |
 | 5. Continuous actions and two qubits | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/5_continuous_two_qubits.ipynb) |
+| 6. Ground states with quantum circuits | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/giovannicemin/rl_tutorial/blob/main/notebooks/6_ground_state_circuits.ipynb) |
 
-- **Save your own copy:** *File → Save a copy in Drive*. Otherwise your work is lost when you close the tab.
+To save your own copy: *File → Save a copy in Drive*. Otherwise your work is lost when you close the tab.
 
 ---
 
